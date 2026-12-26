@@ -12,10 +12,6 @@ Bored infrastructure admin and protogen.
 └─ Also: Protogen
 ```
 
-## Concepts for future Projects
-
-- [Nellie Concept](./nellie_concept.md)
-
 ## Contact
 
 - **GitHub:** [MuffinAmor](https://github.com/MuffinAmor)
