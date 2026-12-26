@@ -1,16 +1,22 @@
-## Hi there 👋
+# MuffinAmor
 
-<!--
-**MuffinAmor/MuffinAmor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bored infrastructure admin and protogen.
 
-Here are some ideas to get you started:
+> **Build deep not wide. Standardize before you automate. Simplify before you scale.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+```
+├─ 🛠️ Infrastructure & Operations
+├─ 🔧 Skills: Python, Proxmox, Networking, Linux Gaming
+└─ 🦊 Also: Protogen
+```
+
+## Contact
+
+- **GitHub:** [MuffinAmor](https://github.com/MuffinAmor)
+
+
+---
+
+
