@@ -7,10 +7,14 @@ Bored infrastructure admin and protogen.
 ## About me
 
 ```
-├─ 🛠️ Infrastructure & Operations
-├─ 🔧 Skills: Python, Proxmox, Networking, Linux Gaming
-└─ 🦊 Also: Protogen
+├─ Infrastructure & Operations
+├─ Skills: Python, Proxmox, Networking, Linux Gaming
+└─ Also: Protogen
 ```
+
+## Concepts for future Projects
+
+- [Nellie Concept](./nellie_concept.md)
 
 ## Contact
 
